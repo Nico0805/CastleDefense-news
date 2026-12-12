@@ -1,6 +1,26 @@
 {
 	"schema": 1,
 	"default_lang": "zh",
-	"updated": "2026-12-11T04:34:18Z",
-	"items": []
+	"updated": "2026-12-12T11:15:47Z",
+	"items": [
+		{
+			"id": "update_0_1_7",
+			"category": "game_update",
+			"importance": "high",
+			"force_show": false,
+			"published_at": "2026-12-12T08:00:00Z",
+			"expires_at": "",
+			"min_version": "",
+			"max_version": "",
+			"cover": "",
+			"zh": {
+				"title": "v0.1.7 更新：远程职业平衡、游戏内公告",
+				"body": "[b]魔法师、修女[/b]\n[ul]\n普攻伤害降低、出手变慢\n普攻射程 25 米（重击 28 米、满蓄 30 米），远远站着打不再没有风险\n普攻命中时的治疗改为 1.5%，0.7 秒最多一次\n[/ul]\n剑士不变。\n\n[b]游戏内公告[/b]\n[ul]\n可以在广场查看版本更新、活动和维护公告\n重要公告在第一次进入广场时弹出，紧急维护会在顶部显示红色提示\n关掉弹窗不算已读，点「我已阅读」或打开公告才算\n没有网络时显示上次保存的公告\n[/ul]\n\n[b]设置[/b]\n新增「游戏语言」（自动 / 中文 / English），目前用于公告。\n\n联机时所有玩家需要使用同一版本。"
+			},
+			"en": {
+				"title": "v0.1.7 update: ranged class balance, in-game news",
+				"body": "[b]Mage and Cleric[/b]\n[ul]\nLower basic attack damage and slower attack speed\nBasic attack range is now 25 m (heavy 28 m, full charge 30 m), so attacking from far away is no longer risk-free\nBasic attack healing is now 1.5%, at most once every 0.7 s\n[/ul]\nThe Swordsman is unchanged.\n\n[b]In-game news[/b]\n[ul]\nRead update, event and maintenance notices in the plaza\nImportant notices pop up the first time you enter the plaza; urgent maintenance shows a red banner at the top\nClosing a popup does not mark it as read; press \"I've read this\" or open the notice\nWithout a connection, the last saved notices are shown\n[/ul]\n\n[b]Settings[/b]\nNew \"Game language\" option (Auto / 中文 / English), currently used for news.\n\nAll players must use the same version to play together."
+			}
+		}
+	]
 }
