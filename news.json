@@ -1,8 +1,27 @@
 {
 	"schema": 1,
 	"default_lang": "zh",
-	"updated": "2026-12-12T11:15:47Z",
+	"updated": "2026-12-13T03:33:53Z",
 	"items": [
+		{
+			"id": "update_0_1_8",
+			"category": "game_update",
+			"importance": "high",
+			"force_show": false,
+			"published_at": "2026-12-13T04:00:00Z",
+			"expires_at": "",
+			"min_version": "",
+			"max_version": "",
+			"cover": "",
+			"zh": {
+				"title": "v0.1.8 更新：悬崖要塞、新怪物、双手剑",
+				"body": "[b]新守城地图：悬崖要塞[/b]\n城墙、塔楼、吊桥、峡谷瀑布，水晶放在神殿的水晶大厅里。敌人会自动寻路，走最近的路线冲向水晶。\n\n[b]四种新怪物[/b]\n[ul]\n重甲攻城猎犬：成群直冲水晶\n腐化亡灵骑士：重甲，正面格挡，抗元素\n浮空符文晶体构装体：浮在空中，用光束和地面冲击远距离攻击\n带翼黑曜石石像鬼：飞行，专找落单的玩家俯冲\n[/ul]\n每一波的怪物组合更有变化。\n\n[b]奖励[/b]\n[ul]\n打怪会掉落金币、素材和装备，关卡结算时一起发放\n城内救援：守城时救出被困的居民可以拿额外奖励\n[/ul]\n\n[b]武器与技能[/b]\n[ul]\n每把武器属于一个职业，三个职业各自穿一把武器；旧存档的武器会自动分给三个职业\n剑士新武器「双手剑」：出手更慢，伤害和击退更高，专属技能「裂空横扫」「崩山击」\n「职业与装备」面板新增「技能」页，可以自由更换技能\n[/ul]\n\n[b]其他[/b]\n[ul]\n男剑士换成新模型\n公告改到广场的「公告板」查看（出生点右前方，按互动键）\n广场入口标记重新设计\n修复魔法师 / 修女闪避后接攻击时身体一直前倾\n[/ul]\n\n联机时所有玩家需要使用同一版本（v0.1.8）。"
+			},
+			"en": {
+				"title": "v0.1.8 update: Cliff Fortress, new monsters, Greatsword",
+				"body": "[b]New defense map: Cliff Fortress[/b]\nWalls, towers, drawbridges and a canyon with waterfalls; the crystal sits in the temple's crystal hall. Enemies now find their own way along the shortest route to the crystal.\n\n[b]Four new monsters[/b]\n[ul]\nArmored Siege Hound: rushes the crystal in packs\nCorrupted Undead Knight: heavy armor, frontal guard, elemental resistance\nFloating Rune Construct: hovers and attacks from range with beams and ground pulses\nWinged Obsidian Gargoyle: flies and dives at isolated players\n[/ul]\nEach wave now mixes monsters in more varied ways.\n\n[b]Rewards[/b]\n[ul]\nEnemies drop gold, materials and gear, paid out at the end of the stage\nRescues: save trapped citizens during defense for extra rewards\n[/ul]\n\n[b]Weapons and skills[/b]\n[ul]\nEvery weapon belongs to a class, and each class equips its own weapon; weapons from old saves go to all three classes\nNew Swordsman weapon, the Greatsword: slower, with more damage and knockback, plus two greatsword skills, Rending Sweep and Mountain Breaker\nNew Skills tab in the Class & Gear panel to swap skills freely\n[/ul]\n\n[b]Other[/b]\n[ul]\nNew model for the male Swordsman\nNews is now read at the notice board in the plaza (ahead and to the right of the spawn, press Interact)\nRedesigned plaza station markers\nFixed Mage / Cleric staying leaned forward after attacking out of a dodge\n[/ul]\n\nAll players must use the same version (v0.1.8) to play together."
+			}
+		},
 		{
 			"id": "update_0_1_7",
 			"category": "game_update",
