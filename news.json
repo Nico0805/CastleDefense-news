@@ -1,8 +1,27 @@
 {
 	"schema": 1,
 	"default_lang": "zh",
-	"updated": "2026-12-13T03:33:53Z",
+	"updated": "2026-12-16T07:23:39Z",
 	"items": [
+		{
+			"id": "update_0_1_9",
+			"category": "game_update",
+			"importance": "high",
+			"force_show": false,
+			"published_at": "2026-12-16T07:23:15Z",
+			"expires_at": "",
+			"min_version": "",
+			"max_version": "",
+			"cover": "",
+			"zh": {
+				"title": "v0.1.9 更新：防御设施与路障",
+				"body": "[b]防御设施[/b]\n守城地图上有 8 个防御底座，走过去按互动键（默认 G）就能建造：\n[ul]\n弩炮：远程单体，优先打离水晶最近的敌人，升级后能穿透多只\n冰霜塔：范围冰伤，并让敌人减速\n[/ul]\n两种设施都能升到 3 级，也可以拆除返还一半。花的是全队共用的「军资」（屏幕上方波次那一行显示）：开局有一笔，每波开始和每杀一只怪都会增加，只在本局有效。\n\n[b]路障[/b]\n站在敌人的进攻路线上按互动键放路障（最多 6 个），横着拦住道路。路障只挡敌人，自己人可以穿过去。地面和浮空的敌人会停下来攻击它，打坏就倒塌；站在旁边按互动键可以修理或拆除。飞行的石像鬼不受路障影响。\n\n[b]画面[/b]\n[ul]\n悬崖要塞改为傍晚的暖色阳光和峡谷雾气，城墙增加战损、缺口和苔藓，还有草地和树林\n攻城猎犬、亡灵骑士、符文构装体换成新模型，带攻击、受击、眩晕和死亡动作\n男剑士站姿和握剑姿势修正\n[/ul]\n\n[b]联机[/b]\n[ul]\n修复开始守城时队友偶尔被断开、退回广场的问题\n进入守城 / Boss 关卡更快\n[/ul]\n\n联机时所有玩家需要使用同一版本（v0.1.9）。"
+			},
+			"en": {
+				"title": "v0.1.9 update: Defense structures and barricades",
+				"body": "[b]Defense structures[/b]\nThe defense map has 8 defense pads. Walk up to one and press Interact (G by default) to build:\n[ul]\nBallista: long-range single target, aims at the enemy closest to the crystal, pierces several enemies when upgraded\nFrost Tower: area ice damage that also slows enemies\n[/ul]\nBoth can be upgraded to level 3 or dismantled for half the cost back. They cost the team's shared war funds (shown on the wave line at the top of the screen): you start with some, and get more at the start of each wave and for every kill. Funds only last for the current match.\n\n[b]Barricades[/b]\nStand on an enemy attack route and press Interact to place a barricade across the path (up to 6). Barricades only block enemies; your team can walk through them. Ground and hovering enemies stop to attack them, and a barricade collapses when it runs out of health. Press Interact next to one to repair or dismantle it. Flying gargoyles ignore barricades.\n\n[b]Visuals[/b]\n[ul]\nCliff Fortress now has warm evening sunlight and canyon haze, battle-damaged walls with breaches and moss, plus grass and trees\nNew models for the Siege Hound, Undead Knight and Rune Construct, with attack, hit, stun and death animations\nFixed the male Swordsman's idle stance and sword grip\n[/ul]\n\n[b]Multiplayer[/b]\n[ul]\nFixed teammates sometimes being disconnected and sent back to the plaza when a defense match starts\nFaster loading into defense and boss stages\n[/ul]\n\nAll players must use the same version (v0.1.9) to play together."
+			}
+		},
 		{
 			"id": "update_0_1_8",
 			"category": "game_update",
