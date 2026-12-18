@@ -1,8 +1,27 @@
 {
 	"schema": 1,
 	"default_lang": "zh",
-	"updated": "2026-12-16T07:23:39Z",
+	"updated": "2026-12-18T06:38:48Z",
 	"items": [
+		{
+			"id": "update_0_1_10",
+			"category": "game_update",
+			"importance": "high",
+			"force_show": false,
+			"published_at": "2026-12-18T06:30:34Z",
+			"expires_at": "",
+			"min_version": "",
+			"max_version": "",
+			"cover": "",
+			"zh": {
+				"title": "v0.1.10 更新：防御设施会被攻击，也能修理",
+				"body": "[b]守住你的防御设施[/b]\n[ul]\n弩炮和冰霜塔现在有生命。敌人往水晶走时，可能会转去攻击附近的设施\n生命打光后设施会被摧毁，底座空出来可以重建，花掉的军资不返还\n受伤的设施头上会显示生命条，离得远也能看到\n站在设施旁按互动键（默认 G）可以花军资修理，一次补一半生命\n升级设施会增加它的最大生命\n攻城猎犬仍然直冲水晶，飞行的石像鬼也不会攻击设施\n[/ul]\n\n[b]平衡调整[/b]\n[ul]\n弩炮的箭不再击退敌人，也不会打断敌人的攻击。伤害、射速和穿透不变\n[/ul]\n\n联机时所有玩家需要使用同一版本（v0.1.10）。"
+			},
+			"en": {
+				"title": "v0.1.10 update: Defense structures can be attacked and repaired",
+				"body": "[b]Protect your structures[/b]\n[ul]\nBallistas and Frost Towers now have health. Enemies heading for the crystal may turn aside to attack a nearby structure\nA structure is destroyed when its health runs out. The pad can be built on again, but the war funds spent are not refunded\nDamaged structures show a health bar, even from far away\nPress Interact (G by default) next to a structure to repair it with war funds, restoring half its health each time\nUpgrading a structure raises its maximum health\nSiege Hounds still rush the crystal, and flying gargoyles do not attack structures\n[/ul]\n\n[b]Balance[/b]\n[ul]\nBallista bolts no longer knock enemies back or interrupt their attacks. Damage, fire rate and pierce are unchanged\n[/ul]\n\nAll players must use the same version (v0.1.10) to play together."
+			}
+		},
 		{
 			"id": "update_0_1_9",
 			"category": "game_update",
