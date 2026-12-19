@@ -1,8 +1,27 @@
 {
 	"schema": 1,
 	"default_lang": "zh",
-	"updated": "2026-12-18T06:38:48Z",
+	"updated": "2026-12-19T13:21:54Z",
 	"items": [
+		{
+			"id": "update_0_1_11",
+			"category": "game_update",
+			"importance": "high",
+			"force_show": false,
+			"published_at": "2026-12-19T13:21:18Z",
+			"expires_at": "",
+			"min_version": "",
+			"max_version": "",
+			"cover": "",
+			"zh": {
+				"title": "v0.1.11 更新：剑士技能树",
+				"body": "[b]剑士技能树[/b]\n[ul]\n打开「职业与装备」→「技能」→「技能树」，共 11 个节点：通用 2 个、单手剑 5 个、双手剑 4 个\n大多数节点带来新的连招。单手剑可以用冲锋斩接普攻把敌人挑飞，双手剑可以对破防的敌人打出处刑斩\n学习节点要拥有对应类型的剑，穿着它时才生效\n[/ul]\n\n[b]技能点[/b]\n[ul]\n守城或 Boss 胜利获得：普通、困难 1 点，噩梦、地狱 2 点，给这一局使用的职业\n旧存档按已解锁的难度补发：普通以上每解锁一档，每个职业得 2 点\n重置免费，技能点全部退回\n魔法师和修女的技能树还没有开放，他们的技能点会先保留\n[/ul]\n\n[b]其他[/b]\n[ul]\n「职业与装备」面板改为居中显示\n[/ul]\n\n联机时所有玩家需要使用同一版本（v0.1.11）。"
+			},
+			"en": {
+				"title": "v0.1.11 update: Swordsman skill tree",
+				"body": "[b]Swordsman skill tree[/b]\n[ul]\nOpen Class & Gear > Skills > Skill Tree to find 11 nodes: 2 shared, 5 for the one-handed sword and 4 for the greatsword\nMost nodes add new combos. With the one-handed sword, follow Charge with a normal attack to launch enemies. With the greatsword, finish guard-broken enemies with an Execute\nLearning a node requires owning the matching sword type, and it only works while that sword is equipped\n[/ul]\n\n[b]Skill points[/b]\n[ul]\nEarned by winning Defense or Boss stages: 1 point on Normal and Hard, 2 on Nightmare and Hell, for the class you played\nExisting saves receive 2 points per class for each difficulty already unlocked above Normal\nResetting is free and refunds every point\nSkill trees for the Mage and Cleric are not available yet. Their points are kept for later\n[/ul]\n\n[b]Other[/b]\n[ul]\nThe Class & Gear panel is now centered on screen\n[/ul]\n\nAll players must use the same version (v0.1.11) to play together."
+			}
+		},
 		{
 			"id": "update_0_1_10",
 			"category": "game_update",
