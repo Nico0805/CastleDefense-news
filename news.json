@@ -1,8 +1,27 @@
 {
 	"schema": 1,
 	"default_lang": "zh",
-	"updated": "2026-12-25T06:04:01Z",
+	"updated": "2026-12-25T08:55:38Z",
 	"items": [
+		{
+			"id": "update_0_1_13",
+			"category": "game_update",
+			"importance": "high",
+			"force_show": false,
+			"published_at": "2026-12-25T08:55:27Z",
+			"expires_at": "",
+			"min_version": "",
+			"max_version": "",
+			"cover": "",
+			"zh": {
+				"title": "v0.1.13 更新：队友支援房主修复",
+				"body": "[b]联机修复[/b]\n[ul]\n队友给房主的治疗、护盾和增益现在会正常生效\n房主倒地后，队友可以正常把房主救起来\n[/ul]\n\n[b]战斗调整[/b]\n[ul]\n魔法师和修女的重击要等上一发打完才能再次使出，连续点击右键不再造成异常高的伤害\n重击之后接普攻、技能和闪避与以前一样，剑士不受影响\n[/ul]\n\n联机时所有玩家需要使用同一版本（v0.1.13）。"
+			},
+			"en": {
+				"title": "v0.1.13 update: co-op support for the host fixed",
+				"body": "[b]Co-op fixes[/b]\n[ul]\nHeals, shields and buffs from teammates now work on the host\nTeammates can now revive the host when the host is downed\n[/ul]\n\n[b]Combat changes[/b]\n[ul]\nThe Mage and the Cleric must finish one heavy attack before starting the next, so rapidly clicking the right mouse button no longer deals unusually high damage\nFollowing a heavy attack with a normal attack, skill or dodge works as before, and the Swordsman is not affected\n[/ul]\n\nAll players must use the same version (v0.1.13) to play together."
+			}
+		},
 		{
 			"id": "update_0_1_12",
 			"category": "game_update",
