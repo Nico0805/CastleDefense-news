@@ -1,8 +1,27 @@
 {
 	"schema": 1,
 	"default_lang": "zh",
-	"updated": "2026-12-19T13:21:54Z",
+	"updated": "2026-12-25T06:04:01Z",
 	"items": [
+		{
+			"id": "update_0_1_12",
+			"category": "game_update",
+			"importance": "high",
+			"force_show": false,
+			"published_at": "2026-12-25T06:03:55Z",
+			"expires_at": "",
+			"min_version": "",
+			"max_version": "",
+			"cover": "",
+			"zh": {
+				"title": "v0.1.12 更新：魔法师和修女的技能树",
+				"body": "[b]技能树开放[/b]\n[ul]\n魔法师和修女各有 8 个节点，在「职业与装备」→「技能」→「技能树」里学习\n之前攒下的技能点可以直接使用，重置免费\n[/ul]\n\n[b]魔法师[/b]\n[ul]\n冰霜牢笼之后放雷霆审判，闪电会优先劈向范围内的敌人\n普攻打满 3 段后放雷霆审判，落雷轮流带火、冰、雷，自己就能触发元素共鸣\n闪避后重击，不用蓄力就能打出一发强力奥术弹\n[/ul]\n\n[b]修女[/b]\n[ul]\n对眩晕或破防的敌人重击，落下高伤害的圣光柱，对破防的 Boss 也有效\n祝福领域之后放圣光屏障，领域内每个队友都得到护盾\n闪避后放神圣治疗不会减速，可以边跑边治疗\n[/ul]\n\n[b]战斗调整[/b]\n[ul]\n魔法师的「碎冰」不再限于 6 米内的敌人，远处也能打出来\n使用带预瞄的施放方式时，瞄准期间普攻段数不会再清零\n[/ul]\n\n联机时所有玩家需要使用同一版本（v0.1.12）。"
+			},
+			"en": {
+				"title": "v0.1.12 update: Mage and Cleric skill trees",
+				"body": "[b]Skill trees now open[/b]\n[ul]\nThe Mage and the Cleric each have 8 nodes. Learn them in Class & Gear > Skills > Skill Tree\nSkill points you have already saved up can be spent right away, and resetting is free\n[/ul]\n\n[b]Mage[/b]\n[ul]\nCast Thunder Judgment after Frost Prison and the lightning strikes enemies in the area first\nCast Thunder Judgment after 3 normal attacks and the bolts cycle through fire, ice and thunder, triggering elemental resonance on their own\nHeavy attack after a dodge to fire a strong arcane shot without charging\n[/ul]\n\n[b]Cleric[/b]\n[ul]\nHeavy attack a stunned or guard-broken enemy to call down a high-damage pillar of light. It also works on a guard-broken Boss\nCast Light Barrier after Blessed Ground to shield every ally inside the area\nHoly Heal cast after a dodge no longer slows you down, so you can heal on the run\n[/ul]\n\n[b]Combat changes[/b]\n[ul]\nThe Mage's Ice Shatter is no longer limited to enemies within 6 meters and now works at long range\nWith the aim-first casting modes, aiming no longer resets your normal attack combo\n[/ul]\n\nAll players must use the same version (v0.1.12) to play together."
+			}
+		},
 		{
 			"id": "update_0_1_11",
 			"category": "game_update",
